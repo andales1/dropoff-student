@@ -1,0 +1,11 @@
+/data/**
+!/data/uploads/
+!/data/uploads/.gitkeep
+!/data/private/
+!/data/private/.gitkeep
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+.DS_Store

@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      DATA_DIR: /app/data
+      SECRET_KEY: ${SECRET_KEY:?Set a random signing key in the environment or a private .env file}
+      COOKIE_SECURE: ${COOKIE_SECURE:-1}
+    volumes:
+      - dropoff-data:/app/data
+    restart: unless-stopped
+volumes:
+  dropoff-data:
